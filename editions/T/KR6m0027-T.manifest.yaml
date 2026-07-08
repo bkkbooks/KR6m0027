@@ -1,0 +1,154 @@
+canonical_identifier: bkk:krp/KR6m0027/T/v1
+canonical_location: https://kanripo.org/bkk/KR6m0027/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6m0027_001-T.yaml, hash: 'sha256:128aa396755ec7e7bf3bd58a9415275af0ef3c6eee18832013873546f8b175c0'}
+  - {seq: 2, filename: KR6m0027_002-T.yaml, hash: 'sha256:cb6a74bac9266316ea427480dd0586277cd01a268c310e423157b6ec03956085'}
+  - {seq: 3, filename: KR6m0027_003-T.yaml, hash: 'sha256:97ca7d45f1aa46b492292a99a6fae5cfb0c75ac8818a0ea248571625f661b17c'}
+  - {seq: 4, filename: KR6m0027_004-T.yaml, hash: 'sha256:0c244d3e5c3d5bd45d965ce01b06eb8384fafa477073cade31b104a139c3d6c8'}
+  - {seq: 5, filename: KR6m0027_005-T.yaml, hash: 'sha256:62225bf63639bc7ab0a8ac11b9c156ec9c7240084b5e36d66e0c0e62af0937f1'}
+  - {seq: 6, filename: KR6m0027_006-T.yaml, hash: 'sha256:442798cc60a9c0e337941adb18c06996210d8301d352aef0d7bb77d9d4b5e39f'}
+  - {seq: 7, filename: KR6m0027_007-T.yaml, hash: 'sha256:d277592abd3a4a8bbb6ab70b2d82825d74fe444faae6492cea5615218ae16ba0'}
+  - {seq: 8, filename: KR6m0027_008-T.yaml, hash: 'sha256:d9a373dc5341576d2dc72d072a967d1c69fea4244076c3b9d375e17890c0e410'}
+  - {seq: 9, filename: KR6m0027_009-T.yaml, hash: 'sha256:1951448ac2215da03a6a6eb73d52ccea90de841157c6fa724622edc52777fe82'}
+  - {seq: 10, filename: KR6m0027_010-T.yaml, hash: 'sha256:0cb7919c542351e439e32b464d298e8cffc2c806a63223e51c04dc4e7413dd35'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6m0027_001-T.markers.yaml, hash: 'sha256:a5acb9b2d06ce740f0213217e0c23948e282b091cfbe1a648487d9fda6fc81fd'}
+  - {seq: 2, role: markers, filename: assets/KR6m0027_002-T.markers.yaml, hash: 'sha256:7b33a306cbe723c84d77dc2c1028d0f89ff88167ce64edcd51ac0a245b882d52'}
+  - {seq: 3, role: markers, filename: assets/KR6m0027_003-T.markers.yaml, hash: 'sha256:f203b78027ec021aad0745873113b357978c0d5bc3842c530636151c17a61985'}
+  - {seq: 4, role: markers, filename: assets/KR6m0027_004-T.markers.yaml, hash: 'sha256:c345f751d48cebec9474385b6e6b9224f184305a1e85f064054a41bdecf0cc9a'}
+  - {seq: 5, role: markers, filename: assets/KR6m0027_005-T.markers.yaml, hash: 'sha256:eb514832584f2214ed6c284c6cfba22b5abcc008d2dc1a3040e56b1f78730f0a'}
+  - {seq: 6, role: markers, filename: assets/KR6m0027_006-T.markers.yaml, hash: 'sha256:ec0add4796a3329f9a4d5f20b7db745243f75bc27c8e7a761a0779a689f7f89c'}
+  - {seq: 7, role: markers, filename: assets/KR6m0027_007-T.markers.yaml, hash: 'sha256:9ca48fc0ca51e791ea5c953c514ab557610e3f2c6d4becc4b2245d9f81880edf'}
+  - {seq: 8, role: markers, filename: assets/KR6m0027_008-T.markers.yaml, hash: 'sha256:98d090b024d1ddbeda0634c9e0361f194f0f11b67e5c7cadd3068dc49a3678fa'}
+  - {seq: 9, role: markers, filename: assets/KR6m0027_009-T.markers.yaml, hash: 'sha256:9e3a1233bc5a0f0b8f4b5b259fb8a294129c566e63ec6fe6f5a5469830d39647'}
+  - {seq: 10, role: markers, filename: assets/KR6m0027_010-T.markers.yaml, hash: 'sha256:8c394a268e45d827846aaa04cfc02743f45c45913d192ef4e5c227c36df33c82'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 23610
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 25401
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 20552
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 21897
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 21238
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 24748
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 25693
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 18967
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 21581
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 20532
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6m0027_T_010-0362b15.h.10
+    span:
+    - body
+    - 0
+    - 20532
+  label: 三論玄疏文義要第十私抄
+  type: section
+  level: 2
+metadata:
+  title: 三論玄疏文義要
+  identifiers:
+    krp: KR6m0027
+    canon: T
+    vol: '70'
+    'no': '2299'
+  tags:
+    kr-categories: KR6m
+  source:
+    repository: tls-texts
+    path: data/tls/KR6m0027.xml
+  edition:
+    short: T
+hash: sha256:d5c5d6dfc37ab0fb25daefbacb002181528c1622a2cd62e1104fa96c8eb1a129
